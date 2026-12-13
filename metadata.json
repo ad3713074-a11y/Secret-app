@@ -1,0 +1,6 @@
+{
+  "name": "SECRET MUSIC",
+  "description": "Premium dark purple and black music streaming application with live licensed audio streaming, synchronized lyrics, offline authorized downloads, and personalized playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
